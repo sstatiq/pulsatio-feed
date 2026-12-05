@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-05T01:46:34Z",
+ "capturedAt": "2026-12-05T18:58:11Z",
  "rooms": {
   "radio": {
    "shelves": {
@@ -107,6 +107,7 @@
     "watch-interviews": {
      "kind": "video",
      "ids": [
+      "uv.6842611483",
       "mv.6842767360",
       "mv.6841743370",
       "uv.6839430903",
@@ -125,12 +126,16 @@
       "uv.6828568209",
       "uv.6831426918",
       "mv.6827365170",
-      "mv.6830033909",
-      "uv.6828619861"
+      "mv.6830033909"
      ]
     }
    },
    "uploadedVideos": {
+    "6842611483": {
+     "title": "Elton John's Rocket Hour with Joesef",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/FuseSocial211/v4/11/41/c7/1141c7a7-650e-f1d6-76ce-1db225c4d3f5/TN_MS_WW_Elton_Joesef_20261021_AUC_.png/{w}x{h}{c}.{f}",
+     "durationSeconds": 209
+    },
     "6839430903": {
      "title": "Elton John's Rocket Hour with Andrew Scott",
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/FuseSocial221/v4/94/08/8c/94088c0f-2887-3cec-7b67-656729f37775/TN_MS_WW_Elton_AndrewScott_20261120_AUC_.png/{w}x{h}{c}.{f}",
@@ -185,11 +190,6 @@
      "title": "Hudson Westbrook on Made You Look.",
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/FuseSocial211/v4/ab/ab/37/abab3798-aa00-4a95-c0e9-bd7279d92fb6/TN_MS_WW_Kelleigh_HudsonWestbrook_20261103_AUC_Episode.png/{w}x{h}{c}.{f}",
      "durationSeconds": 2364
-    },
-    "6828619861": {
-     "title": "Elton John's Rocket Hour with Fontaines D.C.",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/FuseSocial221/v4/ae/1b/f0/ae1bf0b1-18e0-090a-dc75-acd9531f6f77/TN_MS_WW_Elton_Fontaines_20261021_AUC_.png/{w}x{h}{c}.{f}",
-     "durationSeconds": 179
     }
    }
   }
