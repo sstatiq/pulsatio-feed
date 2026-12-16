@@ -1,12 +1,13 @@
 {
  "version": 1,
- "capturedAt": "2026-12-14T23:22:05Z",
+ "capturedAt": "2026-12-16T08:01:31Z",
  "rooms": {
   "radio": {
    "shelves": {
     "artists-take-over": {
      "kind": "station",
      "ids": [
+      "ra.6845781099",
       "ra.6833076963",
       "ra.6833683470",
       "ra.6836532341",
@@ -25,8 +26,7 @@
       "ra.6809915029",
       "ra.1896858608",
       "ra.1896833899",
-      "ra.6829093581",
-      "ra.6825061315"
+      "ra.6829093581"
      ]
     },
     "latest-episodes": {
@@ -58,6 +58,8 @@
      "kind": "station",
      "ids": [
       "ra.6845754656",
+      "ra.6845782003",
+      "ra.6845650419",
       "ra.6839211016",
       "ra.6841569530",
       "ra.6844246249",
@@ -74,9 +76,7 @@
       "ra.6837567618",
       "ra.6837567175",
       "ra.6841199690",
-      "ra.6837525819",
-      "ra.6841053303",
-      "ra.6839646510"
+      "ra.6837525819"
      ]
     },
     "club-dj-mixes": {
@@ -107,6 +107,7 @@
     "watch-interviews": {
      "kind": "video",
      "ids": [
+      "uv.6847404876",
       "mv.6846342170",
       "mv.6844692242",
       "mv.6844267106",
@@ -125,12 +126,16 @@
       "uv.6834857417",
       "mv.6830920653",
       "uv.6831459188",
-      "uv.6830909989",
-      "uv.6828568209"
+      "uv.6830909989"
      ]
     }
    },
    "uploadedVideos": {
+    "6847404876": {
+     "title": "Stefflon Don: The Nadeska Interview",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/FuseSocial221/v4/45/ad/3e/45ad3e91-5659-6cd3-0ef3-e7f22f563d02/TN_MS_WW_Nadeska_StefflonDon_20261210_AUC_Episode.png/{w}x{h}{c}.{f}",
+     "durationSeconds": 1647
+    },
     "6842611483": {
      "title": "Elton John's Rocket Hour with Joesef",
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/FuseSocial211/v4/11/41/c7/1141c7a7-650e-f1d6-76ce-1db225c4d3f5/TN_MS_WW_Elton_Joesef_20261021_AUC_.png/{w}x{h}{c}.{f}",
@@ -180,11 +185,6 @@
      "title": "Elton John's Rocket Hour with Jamie Miller",
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/FuseSocial211/v4/d4/83/74/d48374a9-43ac-8f44-0ee4-b7780fb55993/TN_MS_WW_Elton_JamieMiller_20261021_AUC_.png/{w}x{h}{c}.{f}",
      "durationSeconds": 190
-    },
-    "6828568209": {
-     "title": "nomi. on this wolf may cry",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/FuseSocial221/v4/54/a1/89/54a189f4-707f-9e77-bde8-5e874105e416/TN_MS_WW_Nadeska_nomi_20260922_AUC_Episode.png/{w}x{h}{c}.{f}",
-     "durationSeconds": 1875
     }
    }
   }
